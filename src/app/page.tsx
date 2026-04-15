@@ -46,6 +46,36 @@ export default function Home() {
         </p>
       </div>
 
+      {/* Setup Guide CTA */}
+      <a
+        href="/guide"
+        className="block mb-10 bg-yellow-400/10 border border-yellow-400/30 rounded-2xl p-5 hover:bg-yellow-400/15 transition-all group"
+      >
+        <div className="flex items-center justify-between">
+          <div className="flex items-center gap-3">
+            <span className="w-10 h-10 rounded-xl bg-yellow-400 text-black flex items-center justify-center text-lg font-bold shrink-0">
+              ?
+            </span>
+            <div>
+              <h3 className="text-[15px] font-bold text-yellow-300">
+                New here? Read the Setup Guide
+              </h3>
+              <p className="text-[13px] text-yellow-300/50">
+                Step-by-step instructions for Claude Code, Codex, Cursor, and more
+              </p>
+            </div>
+          </div>
+          <svg
+            className="w-5 h-5 text-yellow-400/50 group-hover:translate-x-1 transition-transform shrink-0"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+          </svg>
+        </div>
+      </a>
+
       {/* Search + Filters */}
       <div className="flex flex-col sm:flex-row gap-3 mb-8">
         <div className="relative flex-1">

@@ -49,7 +49,7 @@ export default function RootLayout({
               </Link>
               <Link
                 href="/guide"
-                className="text-sm text-white/50 hover:text-white transition-colors"
+                className="text-sm font-semibold bg-yellow-400 text-black px-3.5 py-1.5 rounded-full hover:bg-yellow-300 transition-colors"
               >
                 Setup Guide
               </Link>
